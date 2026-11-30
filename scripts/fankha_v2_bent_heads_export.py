@@ -76,7 +76,7 @@ def main():
                              "'copy_date_hijri_year', copy_date_hijri_year, 'folios', folios, 'lines', `lines`, 'dimensions', dimensions, "
                              "'paper', paper, 'binding', binding, 'metadata', metadata) from manuscripts where id = " + str(row['id']))[0]
             cur['metadata'] = json.loads(cur['metadata']) if isinstance(cur['metadata'], str) else cur['metadata']
-            new = copy_values(above)
+            new = copy_values(above, w)
             changes = {f: {'from': cur[f], 'to': new[f]} for f in cur if f in new and cur[f] != new[f]}
             records.append({'table': 'manuscripts', 'id': row['id'], 'shelfmark': row['shelfmark'], 'category': 'rebuild',
                             'v2': f'{key}#{i - 1}', 'changes': changes})

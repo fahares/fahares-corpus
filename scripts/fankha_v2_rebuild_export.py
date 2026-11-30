@@ -26,8 +26,15 @@ COLUMNS = ['raw_text', 'scribe_name', 'has_other_scribes', 'is_bika', 'is_bita',
            'incipit_text', 'explicit_text', *FLAGS, 'metadata']
 
 
-def values(c):
-    """The site's columns for a v2 copy."""
+def is_distinct(work):
+    """A copy listed under a plain «غیر همانند» entry is a text of its own with the entry's title (fahares item 12,
+    step 14.479). A hedged entry («ظاهراً غیر همانند»، «بعضاً …») does not say it of each copy."""
+    h = (work or {}).get('heterogeneous')
+    return h is not None and not h.get('qualifier')
+
+
+def values(c, work=None):
+    """The site's columns for a v2 copy; `work` is the v2 work it is listed under."""
     date_raw = (c['copy_date'] or {}).get('raw')
     year = (c['copy_date'] or {}).get('sort_year') if date_raw and re.search(r'\d{3,4}', date_raw) else None
     # the copy's scope and description are notes on the site too, typed as v2 types them (step 14.51)
@@ -60,7 +67,8 @@ def values(c):
         **{col: int(f in c['flags']) for col, f in FLAGS.items()},
         'metadata': {'incipits': incipits, 'explicits': [], 'editorial_notes': notes, 'ownership_and_seals': owned,
                      'catalog_citation': c['catalog_citation'], 'residual_notes': None,
-                     **({'editorial_note_types': types} if types else {})},
+                     **({'editorial_note_types': types} if types else {}),
+                     **({'is_distinct_work': True} if is_distinct(work) else {})},
     }
     return v
 
@@ -98,7 +106,7 @@ def main():
             vols[vol] = {w['key']['ordinal']: w for w in load_json('fankha_v2', vol)}
         c = vols[vol][ordinal]['copies'][index]
         row = site[int(mid)]
-        new = values(c)
+        new = values(c, vols[vol][ordinal])
         changes = {k: {'from': row.get(k), 'to': v} for k, v in new.items() if row.get(k) != v}
         records.append({'table': 'manuscripts', 'id': int(mid), 'shelfmark': row['shelfmark'], 'category': 'rebuild',
                         'v2': f'v{vol}-{ordinal}#{index}', 'changes': changes})

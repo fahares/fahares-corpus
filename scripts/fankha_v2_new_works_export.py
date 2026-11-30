@@ -94,8 +94,8 @@ def seq(c):
     return c['key']['seq'] or 1
 
 
-def copy_record(c):
-    v = copy_values(c)
+def copy_record(c, w):
+    v = copy_values(c, w)
     pr = c.get('provenance') or {}
     v.update({'sequence_number': seq(c), 'page_start': pr.get('page_start'), 'page_end': pr.get('page_end'),
               'city': c['city'], 'library': c['library'], 'shelfmark': c['shelfmark']})
@@ -136,7 +136,7 @@ def main():
                                'sequence_number': seq(c)})
                 moved.add(pc['site_id'])
             else:
-                copies.append({'make': copy_record(c)})
+                copies.append({'make': copy_record(c, w)})
         works.append({'v2': p['v2'], 'slug_suffix': p['slug_suffix'], 'columns': work_columns(w, lines), **people(w),
                       'subjects': w['subjects'], 'languages': w['languages'], 'copies': copies})
 
@@ -160,7 +160,7 @@ def main():
                                'sequence_number': seq(c)})
                 moved.add(int(r[0]))
             else:
-                copies.append({'make': copy_record(c)})
+                copies.append({'make': copy_record(c, w)})
         fills.append({'v2': key, 'work_slug': slugs[wid], 'copies': copies})
 
     # works whose columns are a neighbour's
