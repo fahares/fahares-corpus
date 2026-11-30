@@ -15,9 +15,10 @@
 
 ### ۲. فایل‌های استخراج کامل کل ۷۴۷ منبع
 - **[`fankha_complete_catalogs_table.md`](fankha_complete_catalogs_table.md):**
-  - جدول تفصیلی کل ۷۴۷ مدخل استخراج‌شده از صفحات ۴۷ تا ۹۴ مقدمه فنخا، به تفکیک ۳۰ شهر و ۳۴۴ کتابخانه و مجموعه خطی.
+  - جدول تفصیلی کل ۷۴۷ مدخل استخراج‌شده از صفحات ۴۷ تا ۹۴ مقدمه فنخا: ۶۰۸ فهرست کتابخانه در ۳۰ شهر، و ۱۳۹ مأخذ عمومی بی‌شهر (ردیف‌های ۶۰۹ تا ۷۴۷، بخش «برخی از مآخذ عمومی»).
 - **[`fankha_catalogs_parsed.json`](fankha_catalogs_parsed.json):**
   - نسخه ساختاریافته JSON از کل ۷۴۷ مدخل کتابخانه‌ها و مجموعه‌های خطی کشور.
+  - هر مدخل `entry_type` دارد: `library_catalogue`، یا `general_reference` برای مآخذ عمومی، که شهر و کتابخانه ندارند و مؤلفانشان در `authors` است. اسکریپت: [`scripts/fankha_general_references.py`](../scripts/fankha_general_references.py).
 
 ### ۳. راهنمای فنی و کارنامه فهرست‌نگاران
 - **[`fankha_intro_guide.md`](fankha_intro_guide.md):**
