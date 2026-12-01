@@ -2,6 +2,13 @@
 
 تغییرهای هر ریلیز داده‌ی JSON فنخا. آرشیو هر نسخه در [Releases](https://github.com/fahares/fahares-corpus/releases) است.
 
+## v2.10.0 (پارسر؛ هنوز ریلیز نشده)
+
+* **نام‌های مرکب کاتب و پدیدآور (فهارس، مورد ۲۸، گام ۱۴.۴۹۱):** هر نام «الف و ب» یا «الف و دیگران» با تصمیم بازبینی‌شده‌اش در
+  `reconciliations/fankha_compound_people.json` به چند عضو `scribes` بدل می‌شود. هر عضو `text_only` (نامی که شخص سایت
+  نمی‌شود) و `compound` (نام چاپی) دارد. نشان «و دیگران» در `scribes_and_others` نسخه است. برای اثر هم `authors` و
+  `authors_and_others` ساخته می‌شود. ۴۸۸ نام کاتب تفکیک شد (اعضای `scribes`: ۱۱۰٬۹۸۴)، ۶۶ نسخه «و دیگران» دارند.
+
 ## v2.9.0
 
 نخستین ریلیز خروجی **پارسر دوم** (`scripts/fankha_parser_v2.py`، `schema: "fankha/v2"`). آرشیو: `fankha_json_v2.9.0.tar.gz`،
