@@ -1,0 +1,75 @@
+# Sources Fankha cites in the works' bibliographies (fahares backlog item 42). One row per source; its names are in
+# bibliography_names.tsv. key: the source's code on the site (sources.code). registered: on the site before item 42,
+# or new (made by sources:import-bibliography-names). volumes: the volumes a citation is read in (Fankha's citations,
+# not always every volume the book has). edition: the printing, where Fankha's citations show it; «?» where they
+# do not, and the source then stands for the book in whichever printing Fankha read.
+key	registered	kind	title	short_name	authors	volumes	edition	note
+dharia	yes	bibliography	الذریعة الی تصانیف الشیعة	الذریعة	آقابزرگ طهرانی	28
+rayhana	yes	biographical	ریحانة الادب	ریحانة الادب	محمدعلی مدرس تبریزی	8
+kashf	yes	bibliography	کشف الظنون	کشف الظنون	حاجی خلیفه	2		«حاجی خلیفه» و «چلبی» هم همین کتاب‌اند
+idah	yes	bibliography	ایضاح المکنون	ایضاح المکنون	اسماعیل پاشا البغدادی	2
+hadiyya	yes	bibliography	هدیة العارفین	هدیة العارفین	اسماعیل پاشا البغدادی	2
+kahhala	yes	biographical	معجم المؤلفین	معجم المؤلفین	عمر رضا کحالة	15
+zirikli	yes	biographical	الأعلام زرکلی	الأعلام	خیر الدین الزرکلی	8		«اعلام» تنها دوپهلوست و اینجا نیامده
+monzavi	yes	bibliography	فهرستواره کتاب‌های فارسی	فهرستوارۀ منزوی	احمد منزوی	10
+monzavi-nuskhe	yes	union_catalogue	فهرست نسخه‌های خطی فارسی	نسخه‌های منزوی	احمد منزوی	6		«منزوی» تنها: گام ۱۴.۴۸۴ (مورد ۱۲۳)
+mushar-fa	yes	bibliography	فهرست کتاب‌های چاپی فارسی	مشار فارسی	خانبابا مشار	5
+mushar-ar	yes	bibliography	فهرست کتاب‌های چاپی عربی	مشار عربی	خانبابا مشار	1
+mushar-authors	yes	biographical	مؤلفین کتب چاپی فارسی و عربی	مؤلفین کتب چاپی	خانبابا مشار	6
+sarkis	yes	bibliography	معجم المطبوعات العربیة و المعربة	سرکیس	یوسف الیان سرکیس	2
+kashf-hujub	yes	bibliography	کشف الحجب و الأستار	کشف الحجب	اعجاز حسین الکنتوری	1
+zaydiyya	yes	bibliography	مؤلفات الزیدیة	مؤلفات الزیدیة	سید احمد حسینی اشکوری	3
+tazkira	yes	bibliography	تاریخ تذکره‌های فارسی	تاریخ تذکره‌ها	احمد گلچین معانی	2
+mosaffa	yes	biographical	مصفی المقال فی مصنفی علم الرجال	مصفی المقال	آقابزرگ طهرانی	1
+tabaqat	yes	biographical	طبقات أعلام الشیعة	طبقات أعلام الشیعة	آقابزرگ طهرانی	17		ارجاع با «قرن …» جداگانه خوانده می‌شود
+hadith-mss	yes	union_catalogue	فهرستگان نسخه‌های خطی حدیث و علوم حدیث شیعه	فهرستگان حدیث	علی صدرائی خوئی	15
+ayan	yes	biographical	أعیان الشیعة	أعیان الشیعة	سید محسن امین	10
+rawdat	yes	biographical	روضات الجنات فی احوال العلماء و السادات	روضات الجنات	محمدباقر خوانساری	8
+kalam-turath	yes	bibliography	معجم التراث الکلامی	معجم التراث الکلامی	مؤسسة الإمام الصادق	5
+fuqaha	yes	biographical	موسوعة طبقات الفقهاء	طبقات الفقهاء	جعفر السبحانی	14
+dena	new	union_catalogue	فهرستوارۀ دست‌نوشته‌های ایران (دنا)	دنا	مصطفی درایتی	12	چاپ اول، تهران: کتابخانه، موزه و مرکز اسناد مجلس شورای اسلامی، ۱۳۸۹ش	فنخا به چاپ اول ارجاع می‌دهد (تصمیم کاربر، ۱۵ آبان ۱۴۰۵)
+mushtarak-pakistan	new	union_catalogue	فهرست مشترک نسخه‌های خطی فارسی پاکستان	مشترک پاکستان	احمد منزوی	14	اسلام‌آباد: مرکز تحقیقات فارسی ایران و پاکستان، ۱۳۶۲–۱۳۷۶ش
+amir-najaf	new	library_catalogue	فهرس مخطوطات مکتبة أمیرالمؤمنین العامة	مکتبة امیرالمؤمنین		5	?	نجف؛ از نام عربی شناخته شد، بازبینی شود
+brockelmann	new	bibliography	Geschichte der arabischen Litteratur	بروکلمان	کارل بروکلمان	2	?	ارجاع‌ها دو جلدی‌اند، پس متن آلمانی؛ ترجمۀ عربی در مآخذ عمومی فنخا (ردیف ۶۲۰ تا ۶۲۹) چاپ دیگری است
+brockelmann-suppl	new	bibliography	Geschichte der arabischen Litteratur، ذیل (Supplementband)	بروکلمان، ذیل	کارل بروکلمان	3	?
+mosul-awqaf	new	library_catalogue	فهرس مخطوطات مکتبة الأوقاف العامة فی الموصل	الاوقاف العامة موصل		7	?
+baghdad-awqaf	new	library_catalogue	فهرس المخطوطات العربیة فی مکتبة الأوقاف العامة فی بغداد	الاوقاف العامة بغداد	عبدالله الجبوری	4	?
+sokhanvaran	new	biographical	فرهنگ سخنوران	فرهنگ سخنوران	عبدالرسول خیامپور	1	چاپ اول، تبریز، ۱۳۴۰ش	ارجاع‌ها بی‌جلدند؛ چاپ دوم (۱۳۶۸) دو جلد است
+storey	new	bibliography	Persian Literature: A Bio-Bibliographical Survey	استوری	چارلز امبروز استوری	3	?
+bregel	new	bibliography	ادبیات فارسی بر مبنای تألیف استوری	برگل	یوری برگل	2	?	ترجمه و تکمیل روسی استوری
+sezgin	new	bibliography	تاریخ التراث العربی	سزگین	فؤاد سزگین	10	?	«سزگین» تنها هم اینجاست؛ چاپ آن معلوم نیست
+sezgin-fa	new	bibliography	تاریخ نگارش‌های عربی	تاریخ نگارش‌های عربی	فؤاد سزگین	4	تهران: خانۀ کتاب	ترجمۀ فارسی، در مآخذ عمومی فنخا (ردیف ۶۳۰ تا ۶۳۳)
+shaykhi	new	bibliography	فهرست کتب مشایخ عظام	فهرست کتب مشایخ	ابوالقاسم ابراهیمی کرمانی	2	?
+zaydi-alam	new	biographical	أعلام المؤلفین الزیدیة	اعلام المؤلفین الزیدیة	عبدالسلام الوجیه	1
+dhakhair	new	bibliography	ذخائر التراث العربی الإسلامی	ذخائر التراث	عبدالجبار عبدالرحمن	2
+musawwara	new	bibliography	فهرس المخطوطات المصورة	فهرس المخطوطات المصورة	فؤاد سید	3	?
+riyad	new	biographical	ریاض العلماء و حیاض الفضلاء	ریاض العلماء	میرزا عبدالله افندی	6
+dabf	new	other	دانشنامۀ ادب فارسی	دانشنامۀ ادب فارسی	حسن انوشه	6		جلد ۱: آسیای مرکزی
+fiqh-shia	new	other	مقدمه‌ای بر فقه شیعه	مقدمه‌ای بر فقه شیعه	حسین مدرسی طباطبایی	1
+kashshaf	new	bibliography	کشاف الفهارس	کشاف الفهارس		4	?
+azarbaijan	new	biographical	دانشمندان آذربایجان	دانشمندان آذربایجان	محمدعلی تربیت	1
+majma-iraq	new	library_catalogue	فهرس مخطوطات مکتبة المجمع العلمی العراقی	مجمع العلمی العراقی		4	?
+rieu	new	library_catalogue	Catalogue of the Persian Manuscripts in the British Museum	ریو	چارلز ریو	3
+siyar	new	biographical	سیر أعلام النبلاء	سیر أعلام النبلاء	شمس الدین الذهبی	25	?
+bamdad	new	biographical	شرح حال رجال ایران در قرن ۱۲ و ۱۳ و ۱۴ هجری	رجال ایران	مهدی بامداد	6
+hamadani	new	other	احوال و آثار و اشعار میر سید علی همدانی	احوال میر سید علی همدانی	محمد ریاض	1
+majlisi	new	bibliography	کتابشناسی مجلسی	کتابشناسی مجلسی	حسین درگاهی	1
+farhangnameha	new	bibliography	فرهنگنامه‌های عربی به فارسی	فرهنگنامه‌ها	علینقی منزوی	1
+mawsuat-imamiyya	new	biographical	موسوعة مؤلفی الإمامیة	موسوعة مؤلفی الامامیة	مجمع الفکر الإسلامی	6	?
+hilli	new	bibliography	مکتبة العلامة الحلی	مکتبة العلامة الحلی	سید عبدالعزیز طباطبائی	1
+muallifi-shia	new	biographical	معجم مؤلفی الشیعة	معجم مؤلفی الشیعة	علی الفاضل القائینی النجفی	1
+amal	new	biographical	أمل الآمل	أمل الآمل	شیخ حر عاملی	2	?
+fayz-fehrest	new	bibliography	فهرست‌های خودنوشت فیض کاشانی	فهرست‌های خودنوشت فیض	محسن ناجی نصرآبادی	1		در مآخذ عمومی فنخا (ردیف ۶۹۹)
+mujam-tarikh	new	bibliography	معجم التاریخ التراث الإسلامی فی مکتبات العالم	معجم التاریخ التراث الاسلامی	علی رضا قره بلوط، احمد طوران قره بلوط	6
+tarajim-rijal	new	biographical	تراجم الرجال	تراجم الرجال	سید احمد حسینی اشکوری	4	?
+dji	new	other	دانشنامۀ جهان اسلام	دانشنامۀ جهان اسلام	بنیاد دائرة‌المعارف اسلامی	30
+sadra	new	bibliography	کتابشناسی جامع ملاصدرا	کتابشناسی جامع ملاصدرا	ناهید باقری خرمدشتی، فاطمه عسگری	1		در مآخذ عمومی فنخا (ردیف ۷۰۳)
+uyun	new	biographical	عیون الأنباء فی طبقات الأطباء	عیون الانباء	ابن ابی اصیبعه	2	?
+dme	new	other	دائرة‌المعارف بزرگ اسلامی	دائرة المعارف بزرگ اسلامی	مرکز دائرة‌المعارف بزرگ اسلامی	25
+shamil-hadith	new	bibliography	الفهرس الشامل للتراث العربی الإسلامی المخطوط: الحدیث النبوی الشریف و علومه و رجاله	الفهرس الشامل، الحدیث	مؤسسة آل البیت	3
+ahl-al-bayt	new	bibliography	أهل البیت فی المکتبة العربیة	اهل البیت فی المکتبة العربیة	سید عبدالعزیز طباطبائی	1
+tazkirat-qubur	new	biographical	تذکرة القبور	تذکرة القبور	عبدالکریم گزی	1	?
+dmt	new	other	دائرة‌المعارف تشیع	دائرة المعارف تشیع		15
+yemen-masadir	new	bibliography	مصادر الفکر الإسلامی فی الیمن	مصادر الفکر الاسلامی فی الیمن	عبدالله محمد الحبشی	1
+wafi	new	biographical	الوافی بالوفیات	الوافی بالوفیات	صلاح الدین الصفدی	29	?
+shadharat	new	biographical	شذرات الذهب	شذرات الذهب	ابن العماد الحنبلی	8	?
