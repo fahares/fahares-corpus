@@ -224,19 +224,25 @@ def query(db, sql):
 def load_db(db, volumes):
     vols = ','.join(map(str, volumes))
     works = {}
-    cols = ', '.join(f"'{c}', {c}" for c in WORK_FIELDS)
-    for r in query(db, f"SELECT JSON_OBJECT('id', id, 'slug', slug, 'volume_number', volume_number, {cols}) "
-                       f"FROM works WHERE volume_number IN ({vols})"):
+    # since fahares step 14.399 the volume, the text and the row of a record are its Fankha entry's (source_entries),
+    # and a work's bibliography is no column of works
+    cols = ', '.join(f"'{c}', " + ('NULL' if c == 'bibliography' else f'w.{c}') for c in WORK_FIELDS)
+    for r in query(db, f"SELECT JSON_OBJECT('id', w.id, 'slug', w.slug, 'volume_number', fe.volume_number, {cols}) "
+                       f"FROM works w JOIN source_entries fe ON fe.legacy_type = 'work' AND fe.legacy_id = w.id "
+                       f"WHERE fe.volume_number IN ({vols})"):
         m = re.search(r'-v(\d+)-(\d+)$', r['slug'])
         if m:
             works.setdefault((int(m.group(1)), int(m.group(2))), []).append(r)
     copy_cols = [c for c in COPY_FIELDS if c != 'catalog_citation']
     cols = ', '.join(f"'{c}', m.{c}" for c in copy_cols)
     copies = defaultdict(list)
-    for r in query(db, f"SELECT JSON_OBJECT('id', m.id, 'work_id', m.work_id, 'sequence_number', m.sequence_number, "
-                       f"'raw_text', m.raw_text, 'catalog_citation', JSON_VALUE(m.metadata, '$.catalog_citation'), "
+    for r in query(db, f"SELECT JSON_OBJECT('id', m.id, 'work_id', m.work_id, 'sequence_number', fe.entry_number, "
+                       f"'raw_text', fe.copy_text, 'catalog_citation', ce.citation_text, "
                        f"{cols}) FROM manuscripts m JOIN works w ON w.id = m.work_id "
-                       f"WHERE w.volume_number IN ({vols})"):
+                       f"JOIN source_entries we ON we.legacy_type = 'work' AND we.legacy_id = w.id "
+                       f"LEFT JOIN source_entries fe ON fe.legacy_type = 'manuscript' AND fe.legacy_id = m.id "
+                       f"LEFT JOIN source_entries ce ON ce.legacy_type = 'fankha_citation' AND ce.legacy_id = m.id AND ce.legacy_index = 0 "
+                       f"WHERE we.volume_number IN ({vols})"):
         copies[r['work_id']].append(r)
     protected = defaultdict(set)
     for r in query(db, "SELECT JSON_OBJECT('t', auditable_type, 'id', auditable_id, 'v', new_values) FROM audit_logs "
