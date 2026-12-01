@@ -1,0 +1,151 @@
+# The names Fankha writes for each source of bibliography_sources.tsv (fahares backlog item 42): one row per name, in
+# one of the spellings Fankha uses. A name matches its other spellings too: ي/ی، ك/ک، ة/ه، أ/إ/آ/ا, the ZWNJ or a
+# space or none between the words, and harakat. new: a name the site does not read yet; the site's own patterns
+# (config/bibliography.php, source_citation_forms) already read the rest, and they are here so the table is whole.
+key	name	new
+dharia	الذریعة
+dharia	الذریعه
+dharia	ذریعه
+dharia	الذریعة الی تصانیف الشیعة
+rayhana	ریحانة الادب
+rayhana	ریحانه
+kashf	کشف الظنون
+kashf	کشف الظنون عن اسامی الکتب و الفنون
+kashf	حاجی خلیفه	yes
+kashf	چلبی	yes
+kashf	کشف الظنون حاجی خلیفه	yes
+idah	ایضاح المکنون
+idah	ذیل کشف الظنون
+idah	ذیل چلبی
+hadiyya	هدیة العارفین
+hadiyya	هدیه
+kahhala	معجم المؤلفین
+kahhala	کحاله
+kahhala	معجم المؤلفین کحاله
+zirikli	الاعلام زرکلی
+zirikli	زرکلی
+zirikli	زرکلی الاعلام
+zirikli	زرکلی اعلام
+zirikli	الاعلام
+zirikli	الاعلام للزرکلی
+monzavi	فهرستواره
+monzavi	فهرستواره منزوی
+monzavi	فهرستواره کتابهای فارسی
+monzavi	فهرستواره فارسی
+monzavi-nuskhe	نسخه‌های منزوی
+monzavi-nuskhe	فهرست نسخه‌های خطی فارسی منزوی
+monzavi-nuskhe	فهرست منزوی
+monzavi-nuskhe	منزوی
+mushar-fa	مشار فارسی
+mushar-fa	فهرست مشار
+mushar-fa	مشار
+mushar-ar	مشار عربی
+mushar-ar	عربی مشار
+mushar-ar	مشار چاپی عربی
+mushar-authors	مؤلفین کتب چاپی
+mushar-authors	مشار مؤلفین
+mushar-authors	مؤلفین مشار
+sarkis	سرکیس
+sarkis	معجم المطبوعات العربیة و المعربة
+sarkis	معجم المطبوعات
+sarkis	معجم المطبوعات العربیة
+kashf-hujub	کشف الحجب
+kashf-hujub	کشف الحجب و الاستار
+zaydiyya	مؤلفات الزیدیة
+tazkira	تاریخ تذکره‌های فارسی
+mosaffa	مصفی المقال
+tabaqat	طبقات اعلام الشیعة
+tabaqat	نقباء البشر
+tabaqat	الکرام البررة
+tabaqat	اعلام الشیعة
+hadith-mss	فهرستگان حدیث
+hadith-mss	فهرستگان نسخه‌های خطی حدیث و علوم حدیث شیعه
+hadith-mss	فهرستگان نسخه‌های خطی حدیث
+ayan	اعیان الشیعة
+rawdat	روضات الجنات
+rawdat	روضات
+kalam-turath	معجم التراث الکلامی
+fuqaha	موسوعة طبقات الفقهاء
+dena	دنا	yes
+mushtarak-pakistan	مشترک پاکستان	yes
+mushtarak-pakistan	فهرست مشترک پاکستان	yes
+mushtarak-pakistan	فهرست مشترک	yes
+mushtarak-pakistan	مشترک	yes
+mushtarak-pakistan	فهرست مشترک نسخه‌های خطی فارسی پاکستان	yes
+amir-najaf	مکتبة امیرالمؤمنین	yes
+amir-najaf	مکتبة امیر المؤمنین	yes
+amir-najaf	مکتبة امیرالمومنین	yes
+amir-najaf	مکتبة امیر المومنین	yes
+brockelmann	بروکلمان	yes
+brockelmann	بروکلمن	yes
+brockelmann-suppl	بروکلمان ذیل	yes
+brockelmann-suppl	بروکلمان، ذیل	yes
+brockelmann-suppl	بروکلمن ذیل	yes
+brockelmann-suppl	بروکلمن، ذیل	yes
+mosul-awqaf	الاوقاف العامة موصل	yes
+mosul-awqaf	الاوقاف العامة الموصل	yes
+mosul-awqaf	الاوقاف العامة الموصلی	yes
+mosul-awqaf	الاوقاف العامة فی الموصل	yes
+mosul-awqaf	اوقاف موصل	yes
+baghdad-awqaf	الاوقاف العامة بغداد	yes
+baghdad-awqaf	الاوقاف العامة ببغداد	yes
+baghdad-awqaf	الاوقاف العامة فی بغداد	yes
+baghdad-awqaf	اوقاف بغداد	yes
+sokhanvaran	فرهنگ سخنوران	yes
+storey	استوری	yes
+bregel	برگل	yes
+bregel	بریگل	yes
+sezgin	سزگین	yes
+sezgin	تاریخ التراث العربی	yes
+sezgin-fa	تاریخ نگارش‌های عربی	yes
+shaykhi	فهرست کتب مشایخ	yes
+shaykhi	فهرست کتب مشایخ عظام	yes
+shaykhi	فهرست مشایخ	yes
+zaydi-alam	اعلام المؤلفین الزیدیة	yes
+dhakhair	ذخائر التراث العربی الاسلامی	yes
+dhakhair	ذخائر التراث العربی	yes
+musawwara	فهرس المخطوطات المصورة	yes
+musawwara	فهرست المخطوطات المصورة	yes
+riyad	ریاض العلماء	yes
+dabf	دانشنامه ادب فارسی	yes
+dabf	دانشنامه ادب فارسی آسیای مرکزی	yes
+fiqh-shia	مقدمه‌ای بر فقه شیعه	yes
+kashshaf	کشاف الفهارس	yes
+azarbaijan	دانشمندان آذربایجان	yes
+majma-iraq	مجمع العلمی العراقی	yes
+majma-iraq	المجمع العلمی العراقی	yes
+majma-iraq	مجمع علمی عراقی	yes
+majma-iraq	مجمع علمی	yes
+rieu	ریو	yes
+siyar	سیر اعلام النبلاء	yes
+bamdad	رجال ایران	yes
+bamdad	شرح حال رجال ایران	yes
+hamadani	احوال میر سید علی همدانی	yes
+majlisi	کتابشناسی مجلسی	yes
+majlisi	کتاب شناسی مجلسی	yes
+farhangnameha	فرهنگنامه‌های عربی به فارسی	yes
+farhangnameha	فرهنگنامه‌ها	yes
+mawsuat-imamiyya	موسوعة مؤلفی الامامیة	yes
+hilli	مکتبة العلامة الحلی	yes
+muallifi-shia	معجم مؤلفی الشیعة	yes
+amal	امل الآمل	yes
+fayz-fehrest	فهرست‌های خودنوشت فیض کاشانی	yes
+fayz-fehrest	فهرست‌های خودنوشت فیض	yes
+mujam-tarikh	معجم التاریخ التراث الاسلامی	yes
+tarajim-rijal	تراجم الرجال	yes
+dji	دانشنامه جهان اسلام	yes
+sadra	کتابشناسی جامع ملاصدرا	yes
+uyun	عیون الانباء	yes
+uyun	عیون الانباء فی طبقات الاطباء	yes
+dme	دائرة المعارف بزرگ اسلامی	yes
+dme	دایرة المعارف بزرگ اسلامی	yes
+dme	دانشنامه بزرگ اسلامی	yes
+shamil-hadith	الفهرس الشامل الحدیث النبوی و علومه	yes
+shamil-hadith	الفهرس الشامل، الحدیث النبوی و علومه	yes
+ahl-al-bayt	اهل البیت فی المکتبة العربیة	yes
+tazkirat-qubur	تذکرة القبور	yes
+dmt	دائرة المعارف تشیع	yes
+dmt	دایرة المعارف تشیع	yes
+yemen-masadir	مصادر الفکر الاسلامی فی الیمن	yes
+wafi	الوافی بالوفیات	yes
+shadharat	شذرات الذهب	yes
