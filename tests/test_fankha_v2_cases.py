@@ -151,5 +151,29 @@ class TheCopysOwnLine(unittest.TestCase):
         self.assertIsNone(c['explicit'])
 
 
+    # compound names (fahares backlog item 28, step 14.491): the reviewed decisions in reconciliations/
+    def people(self, line):
+        w = {'author': None, 'copies': [copy(line)]}
+        P.apply_compound_people(w)
+        c = w['copies'][0]
+        return [(s['name'], s['text_only']) for s in c['scribes']], c['scribes_and_others']
+
+    def test_a_compound_scribe_split_by_its_decision(self):
+        self.assertEqual(self.people('خط: نسخ، کا: علی اکبر و حسین بن منصور سبزواری، تا: ذیحجه1076ق؛ 10گ'),
+                         ([('علی اکبر', True), ('حسین بن منصور سبزواری', False)], False))
+
+    def test_and_others_is_a_flag(self):
+        self.assertEqual(self.people('خط: نسخ، کا: شیخ آقا بزرگ تهرانی و دیگران، بی‌تا؛ 10گ'),
+                         ([('شیخ آقا بزرگ تهرانی', False)], True))
+        self.assertEqual(self.people('خط: نسخ، کا: منشی طبری و دیگران، بی‌تا؛ 10گ'), ([('منشی طبری', False)], True))
+
+    def test_a_nisba_cut_by_the_print_is_one_name(self):
+        self.assertEqual(self.people('خط: نسخ، کا: اصیل بن عبدالباقی و انشانی، تا: غره رجب 1075ق؛ 364گ'),
+                         ([('اصیل بن عبدالباقی وانشانی', False)], False))
+
+    def test_a_kept_name_stays_as_printed(self):
+        self.assertEqual(self.people('خط: نسخ خوش، کا: کطکولا و هطه شهریاری، تا: 1184ق؛ 22گ'),
+                         ([('کطکولا و هطه شهریاری', False)], False))
+
 if __name__ == '__main__':
     unittest.main()

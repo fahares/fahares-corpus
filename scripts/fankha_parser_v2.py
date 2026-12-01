@@ -31,7 +31,7 @@ from fankha_parser import (  # noqa: E402
     extract_author_and_date, is_author_line, is_bib_citation, split_bib_citations, is_catalog_citation,
 )
 
-PARSER_VERSION = '2.9.0'
+PARSER_VERSION = '2.10.0'
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAGE = re.compile(r'<!--\s*page:\s*(\d+)\s*-->')
 INVISIBLE = re.compile(r'[‎‏‪-‮﻿]')
@@ -1569,7 +1569,60 @@ def parse_work(lines: List[Line], vol: int, ordinal: int) -> Dict[str, Any]:
         w['provenance']['page_end'] = lines[-1].page_end
     w['copies'] = copies
     link_part_refs(w)
+    apply_compound_people(w)
     return w
+
+
+# Compound names, «الف و ب» or «الف و دیگران» (fahares backlog item 28, step 14.491). The reviewed decision for each
+# name is kept in reconciliations/fankha_compound_people.json, so a new parse comes to the same people as the site:
+# split → one entry per part; others → the named parts and the «و دیگران» flag; edit → the corrected name; keep,
+# not_a_name and review → the name as printed. A name with no decision only loses a final «و دیگران» to the flag.
+COMPOUND_FILE = os.path.join(ROOT, 'reconciliations', 'fankha_compound_people.json')
+AND_OTHERS = re.compile(r'\s+و\s+(?:دیگران|ديگران|غیره|غيره|چند\s+کاتب\s+دیگر)\s*$')
+_compound: Optional[Dict[str, Dict[str, Any]]] = None
+
+
+def compound_key(name: str) -> str:
+    name = PAGE.sub(' ', name).replace('ي', 'ی').replace('ك', 'ک').replace('\u200c', ' ')
+    return re.sub(r'\s+', ' ', name).strip()
+
+
+def compound_decision(name: str) -> Optional[Dict[str, Any]]:
+    global _compound
+    if _compound is None:
+        with open(COMPOUND_FILE, encoding='utf-8') as fh:
+            _compound = {compound_key(e['name']): e for e in json.load(fh)['entries']}
+    return _compound.get(compound_key(name))
+
+
+def compound_people(name: str) -> Tuple[List[Dict[str, Any]], bool]:
+    """The people a printed name stands for, each {name, note, text_only, compound}, and the «و دیگران» flag."""
+    e = compound_decision(name)
+    if e and e['decision'] in ('split', 'others') and e['parts']:
+        return ([{'name': p['name'], 'note': p.get('note'), 'text_only': bool(p.get('text')), 'compound': name}
+                 for p in e['parts']], e['decision'] == 'others' or bool(e.get('has_others')))
+    if e and e['decision'] == 'edit' and (e.get('person_set') or {}).get('name'):
+        return [{'name': e['person_set']['name'], 'note': None, 'text_only': False, 'compound': name}], False
+    if e:
+        return [{'name': name, 'note': None, 'text_only': False, 'compound': None}], False
+    m = AND_OTHERS.search(name)
+    if m and name[:m.start()].strip():
+        return [{'name': name[:m.start()].strip(), 'note': None, 'text_only': False, 'compound': name}], True
+    return [{'name': name, 'note': None, 'text_only': False, 'compound': None}], False
+
+
+def apply_compound_people(w):
+    a = w.get('author')
+    w['authors'], w['authors_and_others'] = (compound_people(a['name']) if a and a.get('name') else ([], False))
+    for c in w['copies']:
+        scribes, others = [], False
+        for s in c['scribes']:
+            people, more = compound_people(s['name'])
+            others = others or more
+            for p in people:
+                scribes.append({**s, 'name': p['name'], 'note': p['note'] or s.get('note'), 'text_only': p['text_only'],
+                                'compound': p['compound']})
+        c['scribes'], c['scribes_and_others'] = scribes, others
 
 
 def parse_volume(vol: int, text: str) -> Dict[str, Any]:
