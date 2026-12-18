@@ -1,0 +1,377 @@
+{
+ "about": "Fahares step 14.716: copies whose OCR-misread Fankha shelfmark was put right in step 14.452 in the text, but whose printed shelfmark another record of the library holds. Each was checked on the library's own printed catalogue (page images, Sonnet, checked by Claude); the copy takes the catalogue's shelfmark. A copy that is the same physical item as the other record under another work keeps its own record (Fankha lists it twice).",
+ "merges": [],
+ "corrections": [
+  {
+   "library": "mshhd-gohrshad-25",
+   "shelfmark": "1728/5",
+   "work": "adab-ol-bahs-va-l-monazere-v1-139",
+   "to": "1779/5",
+   "why": "Fankha prints «1778/5» where the OCR text had «1728/5»; the library's catalogue [ف: 5-199] gives «1779/5» for this copy (p199-200: item 5 (colophon 1065) in collection numbered (1779) after entry; 1778 is prior)"
+  },
+  {
+   "library": "km-mraashy-2",
+   "shelfmark": "5772/2",
+   "work": "ijazat-un-li-s-sayyid-muammad-ibn-i-ali-ibn-i-iydar-i-usayn-al-amili-v1-1569",
+   "to": "5777/2",
+   "why": "Fankha prints «5777/2» where the OCR text had «5772/2»; the library's catalogue [ف: 15-163] gives «5777/2» for this copy (p163: collection 5777, extra unnumbered item: Futuni ijaza; Jaza'iri ijaza is main item 2)"
+  },
+  {
+   "library": "km-mraashy-2",
+   "shelfmark": "17000",
+   "work": "adiya-v2-1403",
+   "to": "1700",
+   "why": "Fankha prints «1700» where the OCR text had «17000»; the library's catalogue [ف: 5-94] gives «1700» for this copy (p94-95: entry 1700 Kitab du'a, Monday 16 Rabi I 1320, 10.5x15)"
+  },
+  {
+   "library": "thran-mgls-4",
+   "shelfmark": "8782/1",
+   "work": "arbaun-e-hadis-v2-1660",
+   "to": "8787/1",
+   "why": "Fankha prints «8787/1» where the OCR text had «8782/1»; the library's catalogue [ف: 28 - 262] gives «8787/1» for this copy (p261-262: collection 8787 item 1 Arbaun hadith, Rajab Ali Tusi; Hatif is other item)"
+  },
+  {
+   "library": "thran-danshgah-3",
+   "shelfmark": "862/7",
+   "work": "anvar-ol-hekma-v5-262",
+   "to": "867/7",
+   "why": "Fankha prints «867/7» where the OCR text had «862/7»; the library's catalogue [ف: 3-414] gives «867/7» for this copy (p414: Anwar al-Hikma copy no.7 notebook, shelf 867, 20 Jumada II 1213)"
+  },
+  {
+   "library": "thran-mly-11",
+   "shelfmark": "1728",
+   "work": "tarix-e-mamlekat-e-hendustan-v6-1925",
+   "to": "1778",
+   "why": "Fankha prints «1778» where the OCR text had «1728»; the library's catalogue [ف: 4-236] gives «1778» for this copy (p236: F/1778 Tarikh kull mamlakat Hindustan vol 4, Sahafbashi, 1320)"
+  },
+  {
+   "library": "thran-mly-11",
+   "shelfmark": "828",
+   "work": "tahrir-e-osul-e-oqlides-t-v7-204",
+   "to": "878",
+   "why": "Fankha prints «878» where the OCR text had «828»; the library's catalogue [ف: 2-412] gives «878» for this copy (p412: F/878 translation of Tahrir Uqlidis, 13th c., 135x210)"
+  },
+  {
+   "library": "thran-danshgah-3",
+   "shelfmark": "2882/7-ف",
+   "work": "at-tasawwuf-v8-763",
+   "to": "2887/7-ف",
+   "why": "Fankha prints «2887/7-ف» where the OCR text had «2882/7-ف»; the library's catalogue [فیلمها ف: 1 - 739] gives «2887/7-ف» for this copy (p739: collection F 2887, item 7 Ilm al-tasawwuf, Zamakhshari, 4 Shaban 1293)"
+  },
+  {
+   "library": "thran-mly-11",
+   "shelfmark": "1218/3",
+   "work": "taliqat-e-asar-e-motanabbi-va-digaran-v8-1121",
+   "to": "1418/3",
+   "why": "Fankha prints «1418/3» where the OCR text had «1218/3»; the library's catalogue [ف: 9 - 438] gives «1418/3» for this copy (p438: 1418/3 Ta'liqat ash'ar Mutanabbi wa digaran, Ibn Hajib; collection 13x19.5)"
+  },
+  {
+   "library": "mshhd-rdoy-1",
+   "shelfmark": "14700",
+   "work": "tafsir-u-ayat-i-wa-du-suhada-a-kum-v8-1599",
+   "to": "1470",
+   "why": "Fankha prints «1470» where the OCR text had «14700»; the library's catalogue [ف: 4 - 419] gives «1470» for this copy (p419: entry 280 tafsir ayat wad'u shuhadaakum, shelfmark 1470)"
+  },
+  {
+   "library": "thran-mly-11",
+   "shelfmark": "2200",
+   "work": "tafsir-ul-quran-il-karim-v8-2021",
+   "to": "220",
+   "why": "Fankha prints «220» where the OCR text had «2200»; the library's catalogue [ف: 7 - 189] gives «220» for this copy (p189: shelf 220 Tafsir Qadi, 1183, 16x21; Fankha attributes Ibn Arabi)"
+  },
+  {
+   "library": "asfhan-danshgah-30",
+   "shelfmark": "3200",
+   "work": "jawahir-ul-kalam-fi-s-i-sarayi-il-islam-v11-144",
+   "to": "320",
+   "why": "Fankha prints «320» where the OCR text had «3200»; the library's catalogue [ف: 1 - 234] gives «320» for this copy (p234: entry 320 Jawahir al-Kalam, 13th c., 30.5x20.5; 322 also similar but p235)"
+  },
+  {
+   "library": "thran-mly-11",
+   "shelfmark": "9000",
+   "work": "jehadiye-v11-265",
+   "to": "900",
+   "why": "Fankha prints «900» where the OCR text had «9000»; the library's catalogue [ف: 2 - 435] gives «900» for this copy (p435-436: F/900 Risala Jihadiyya, copied 1226, 140x205)"
+  },
+  {
+   "library": "thran-mly-11",
+   "shelfmark": "2368",
+   "work": "asiyat-u-imtian-il-akiya-v11-643",
+   "to": "236",
+   "why": "Fankha prints «236» where the OCR text had «2368»; the library's catalogue [نشریه: 11 - 192] gives «236» for this copy (p192: entry with shelfmark A236, Tuesday 2 Jumada II 1120, copyist Muhammad b. Ahmad Ali)"
+  },
+  {
+   "library": "km-fydyh-8",
+   "shelfmark": "1712",
+   "work": "asiyat-u-tahib-il-mantiq-v11-861",
+   "to": "1717",
+   "why": "Fankha prints «1717» where the OCR text had «1712»; the library's catalogue [ف: 1 - 77] gives «1717» for this copy (p77: ش 1717, Abdullah Mirzai, 1275, 50 leaves, 10x17)"
+  },
+  {
+   "library": "thran-mly-11",
+   "shelfmark": "1472",
+   "work": "asiyat-us-sifa-v12-123",
+   "to": "1477",
+   "why": "Fankha prints «1477» where the OCR text had «1472»; the library's catalogue [ف: 9 - 500] gives «1477» for this copy (p500: ع/1477 Hashiya on Ilahiyyat Shifa by Sadr al-Din Shirazi; p501 gives 178 leaves)"
+  },
+  {
+   "library": "thran-mly-11",
+   "shelfmark": "2600",
+   "work": "asiyat-ul-mutawwal-v12-619",
+   "to": "260",
+   "why": "Fankha prints «260» where the OCR text had «2600»; the library's catalogue [ف: 7 - 232] gives «260» for this copy (p232: ع/260 Hashiyat Mutawwal, Jurjani, 1200, 166 leaves)"
+  },
+  {
+   "library": "thran-mlk-15",
+   "shelfmark": "4492/1",
+   "work": "havi-dar-teb-v12-862",
+   "to": "4497/2",
+   "why": "Fankha prints «4497/1» where the OCR text had «4492/1»; the library's catalogue [ف: 7 - 412] gives «4497/2» for this copy (p412: collection 4497; Hawi dar tibb is item 2; item 1 is talismans)"
+  },
+  {
+   "library": "thran-mly-11",
+   "shelfmark": "2272/5",
+   "work": "ujjiyat-ul-mafhum-bi-l-awlawiyya-v12-1140",
+   "to": "2277/5",
+   "why": "Fankha prints «2277/5» where the OCR text had «2272/5»; the library's catalogue [ف: 11 - 687] gives «2277/5» for this copy (p687: ع/2277/5 Hujjiyyat al-mafhum bi-l-awlawiyya)"
+  },
+  {
+   "library": "asfhan-danshgah-30",
+   "shelfmark": "172",
+   "work": "all-u-muskilat-il-isarat-wa-t-tanbihat-v13-943",
+   "to": "177",
+   "why": "Fankha prints «177» where the OCR text had «172»; the library's catalogue [ف: 1 - 127] gives «177» for this copy (p127: shelfmark (177) Hall mushkilat al-Isharat, Tusi, 16 lines, 15x23.5)"
+  },
+  {
+   "library": "asfhan-danshgah-30",
+   "shelfmark": "3100",
+   "work": "hayat-ol-qolub-v13-1232",
+   "to": "310",
+   "why": "Fankha prints «310» where the OCR text had «3100»; the library's catalogue [ف: 1 - 229] gives «310» for this copy (p229: shelfmark (310) Hayat al-qulub, vol. 2, 1245, 430 leaves)"
+  },
+  {
+   "library": "thran-mly-11",
+   "shelfmark": "10000",
+   "work": "xulasat-us-suluk-fi-nayl-ir-rafa-wa-s-sumuk-v13-2061",
+   "to": "1000",
+   "why": "Fankha prints «1000» where the OCR text had «10000»; the library's catalogue [ف: 8 - 486] gives «1000» for this copy (p486: ع/1000 Khulasat al-suluk, Haji b. Sa'id Qabsi)"
+  },
+  {
+   "library": "mshhd-rdoy-1",
+   "shelfmark": "10400",
+   "work": "ad-dilalat-r-un-fi-v14-2111",
+   "to": "1040",
+   "why": "Fankha prints «1040» where the OCR text had «10400»; the library's catalogue [ف: 1 - 356] gives «1040» for this copy (p356: item 3 of collection 1038 has own number 1040, Risala dar dalalat)"
+  },
+  {
+   "library": "thran-mgls-4",
+   "shelfmark": "10000",
+   "work": "d-e-soha-v15-771",
+   "to": "1000",
+   "why": "Fankha prints «1000» where the OCR text had «10000»; the library's catalogue [ف: 3 - 246] gives «1000» for this copy (p246: shelfmark 1000 Diwan Saha; p247 contents list includes Ashiq o Ma'shuq masnavi)"
+  },
+  {
+   "library": "mshhd-rdoy-1",
+   "shelfmark": "104900",
+   "work": "d-e-safi-v15-990",
+   "to": "10490",
+   "why": "Fankha prints «10490» where the OCR text had «104900»; the library's catalogue [ف: 9 - 143] gives «10490» for this copy (p143: Diwan Safi, number 10490, Mulla-bashi; other copy likely same entry misnamed)"
+  },
+  {
+   "library": "thran-mgls-4",
+   "shelfmark": "13392/2",
+   "work": "d-e-molla-hasan-e-jani-ye-heravi-v15-1809",
+   "to": "13397/1",
+   "why": "Fankha prints «13397/2» where the OCR text had «13392/2»; the library's catalogue [ف: 36 - 332] gives «13397/1» for this copy (p332: 13397 collection, item 1 Diwan Jani Heravi; item 2 is irfani risala)"
+  },
+  {
+   "library": "thran-mly-11",
+   "shelfmark": "2500",
+   "work": "zaxire-ye-xarazmsahi-v16-78",
+   "to": "250",
+   "why": "Fankha prints «250» where the OCR text had «2500»; the library's catalogue [ف: 1 - 250] gives «250» for this copy (p250: رف/250 Dhakhira Khwarazmshahi, vol. 6, 456 leaves)"
+  },
+  {
+   "library": "thran-dayrh-almaaarf-20",
+   "shelfmark": "212/7",
+   "work": "ad-dahab-v16-316",
+   "to": "217/7",
+   "why": "Fankha prints «217/7» where the OCR text had «212/7»; the library's catalogue [ف: 1 - 116] gives «217/7» for this copy (p116: (7) 217 Kitab al-Dhahab, Jabir, 13th c., ff. 60b-70b in collection)"
+  },
+  {
+   "library": "thran-mly-11",
+   "shelfmark": "5200",
+   "work": "ruznamce-ye-mamlekat-e-xorasan-v16-2229",
+   "to": "520",
+   "why": "Fankha prints «520» where the OCR text had «5200»; the library's catalogue [ف: 2 - 16] gives «520» for this copy (p.16: entry ف/520 Roznamcheh Mamlakat Khorasan)"
+  },
+  {
+   "library": "thran-mly-11",
+   "shelfmark": "1872",
+   "work": "rawzat-os-safa-fi-sirat-el-anbiya-va-l-moluk-va-l-xolafa-v17-101",
+   "to": "1877",
+   "why": "Fankha prints «1877» where the OCR text had «1872»; the library's catalogue [ف: 4 - 336] gives «1877» for this copy (p.336: ف/1877 Rawdat al-Safa vol. 5)"
+  },
+  {
+   "library": "thran-dayrh-almaaarf-20",
+   "shelfmark": "1500/600",
+   "work": "soxanan-e-xaje-abd-ol-lah-v17-1594",
+   "to": "1500/60",
+   "why": "Fankha prints «1500/60» where the OCR text had «1500/600»; the library's catalogue [ف: 3 - 172] gives «1500/60» for this copy (p.172: (60)1500 Sokhanan Khwaja Abdullah; same collection 1500, other part unseen)"
+  },
+  {
+   "library": "thran-mly-11",
+   "shelfmark": "503",
+   "work": "safar-name-ye-caman-soltaniya-v18-476",
+   "to": "502",
+   "why": "Fankha prints «502» where the OCR text had «503»; the library's catalogue [ف: 2 - 2] gives «502» for this copy (p.2: ف/502 Safarnameh Chaman Soltaniyeh)"
+  },
+  {
+   "library": "mshhd-rdoy-1",
+   "shelfmark": "4100",
+   "work": "s-uz-zowra-v19-1907",
+   "to": "410",
+   "why": "Fankha prints «410» where the OCR text had «4100»; the library's catalogue [ف: 4 – 75] gives «410» for this copy (p.75: Sharh al-Zawra entry, 15 leaves, 21 lines, waqf Naini, 410)"
+  },
+  {
+   "library": "mshhd-rdoy-1",
+   "shelfmark": "2000",
+   "work": "s-ul-fusul-in-nasiriyya-v20-419",
+   "to": "200",
+   "why": "Fankha prints «200» where the OCR text had «2000»; the library's catalogue [ف: 1 - 154] gives «200» for this copy (p.154: entry 175 Sharh Fusul Nasiriyya, number 200)"
+  },
+  {
+   "library": "thran-mgls-4",
+   "shelfmark": "812/4",
+   "work": "sol-multaqit-men-maani-herz-ol-amani-v20-1484",
+   "to": "817/4",
+   "why": "Fankha prints «817/4» where the OCR text had «812/4»; the library's catalogue [ف: 3- 38] gives «817/4» for this copy (p.38: (817/4) al-Multaqat from Hirz al-Amani; same entry and citation)"
+  },
+  {
+   "library": "thran-mly-11",
+   "shelfmark": "12000",
+   "work": "serat-ol-haqq-v21-958",
+   "to": "1200",
+   "why": "Fankha prints «1200» where the OCR text had «12000»; the library's catalogue [ف: 3 - 231] gives «1200» for this copy (p.231: ف/1200 Sirat-e Haqq, Borujerdi)"
+  },
+  {
+   "library": "mshhd-rdoy-1",
+   "shelfmark": "ض2110",
+   "work": "al-asir-ul-inabi-v22-1662",
+   "to": "ض21110",
+   "why": "Fankha prints «ض21110» where the OCR text had «ض2110»; the library's catalogue [ف: 21 - 959] gives «ض21110» for this copy (p.959: entry 1671 al-Asir al-Inabi, Za(21110))"
+  },
+  {
+   "library": "thran-mly-11",
+   "shelfmark": "8200",
+   "work": "uyun-ul-isab-v23-366",
+   "to": "820",
+   "why": "Fankha prints «820» where the OCR text had «8200»; the library's catalogue [ف: 8 - 323] gives «820» for this copy (p.323: ع/820 Uyun al-Hisab, Yazdi)"
+  },
+  {
+   "library": "mshhd-alhyat-38",
+   "shelfmark": "3500",
+   "work": "gurar-ul-ikam-wa-durar-ul-kalim-v23-585",
+   "to": "350",
+   "why": "Fankha prints «350» where the OCR text had «3500»; the library's catalogue [ف: 1 - 209] gives «350» for this copy (p.209: entry 413 Ghurar al-Hikam, [number 350])"
+  },
+  {
+   "library": "thran-mftah-16",
+   "shelfmark": "1223",
+   "work": "farhad-va-sirin-v23-1780",
+   "to": "1233",
+   "why": "Fankha prints «1233» where the OCR text had «1223»; the library's catalogue [نشریه: 7 - 199] gives «1233» for this copy (p.199: Farhad and Shirin entry, 1233, 22 Jumada II 1258)"
+  },
+  {
+   "library": "thran-lght-namh-dhkhda-27",
+   "shelfmark": "1000",
+   "work": "farhang-e-farsi-v23-1889",
+   "to": "100",
+   "why": "Fankha prints «100» where the OCR text had «1000»; the library's catalogue [نشریه: 3 - 26] gives «100» for this copy (p.26: Farhang-e Farsi be Farsi, number 100, Esmail Borazjani 1317)"
+  },
+  {
+   "library": "thran-mly-11",
+   "shelfmark": "1944",
+   "work": "falsafiya-r-un-v24-693",
+   "to": "1942",
+   "why": "Fankha prints «1942» where the OCR text had «1944»; the library's catalogue [ف: 10 - 614] gives «1942» for this copy (p.614: ع/1942 Resaleh dar falsafeh, 12th century)"
+  },
+  {
+   "library": "thran-mly-11",
+   "shelfmark": "927",
+   "work": "qawaid-ul-akam-fi-marifat-il-masail-alal-i-wa-l-aram-v25-960",
+   "to": "977",
+   "why": "Fankha prints «977» where the OCR text had «927»; the library's catalogue [ف: 8-468] gives «977» for this copy (p.468: entry ع/977 Qawaid al-ahkam vol.2, 971H, 18.5x26)"
+  },
+  {
+   "library": "asfhan-danshgah-30",
+   "shelfmark": "3000",
+   "work": "kasf-ol-haqayeq-v26-441",
+   "to": "300",
+   "why": "Fankha prints «300» where the OCR text had «3000»; the library's catalogue [ف: 1-221] gives «300» for this copy (p.221: entry 300 Kashf al-haqayiq, Nasafi, 5 Muharram 1281, 10.5x17)"
+  },
+  {
+   "library": "thran-mly-11",
+   "shelfmark": "2000",
+   "work": "kasf-ul-maram-fi-s-i-tajrid-il-kalam-v26-621",
+   "to": "200",
+   "why": "Fankha prints «200» where the OCR text had «2000»; the library's catalogue [ف: 7-173] gives «200» for this copy (p.173: entry ع/200 Hashiya tajrid, Tabari, 1250H, 12x21.5)"
+  },
+  {
+   "library": "thran-mgls-4",
+   "shelfmark": "5200",
+   "work": "kefaya-ye-mojahediye-v26-842",
+   "to": "520",
+   "why": "Fankha prints «520» where the OCR text had «5200»; the library's catalogue [ف: 2-305] gives «520» for this copy (p.305: entry 520 Kifayat Mujahidiyya, Mansur b. Muhammad, 986H)"
+  },
+  {
+   "library": "thran-danshgah-3",
+   "shelfmark": "9172/5",
+   "work": "govahi-ye-gozines-e-u-baraye-ozviyyat-v27-365",
+   "to": "9177/5",
+   "why": "Fankha prints «9177/5» where the OCR text had «9172/5»; the library's catalogue [ف: 17-310] gives «9177/5» for this copy (Collection head page not shown; next entry is 9178 (p.311), item 5 on p.310)"
+  },
+  {
+   "library": "thran-mgls-4",
+   "shelfmark": "7400",
+   "work": "moraqqa-v29-256",
+   "to": "740",
+   "why": "Fankha prints «740» where the OCR text had «7400»; the library's catalogue [ف: 2-469] gives «740» for this copy (p.469-470: Murraqa no.740, 34 letters of Amin al-Dawla, 22x16)"
+  },
+  {
+   "library": "mshhd-rdoy-1",
+   "shelfmark": "16692",
+   "work": "mataleb-e-aliye-v29-1749",
+   "to": "16992",
+   "why": "Fankha prints «16992» where the OCR text had «16692»; the library's catalogue [ف: 26-543] gives «16992» for this copy (p.543: entry 1001 Matalib aliya vol.14 (16992), 14x20.5, matching ending)"
+  },
+  {
+   "library": "thran-mly-11",
+   "shelfmark": "826",
+   "work": "mifta-ul-fala-wa-misba-un-naja-fi-s-i-dua-issaba-v30-1770",
+   "to": "876",
+   "why": "Fankha prints «876» where the OCR text had «826»; the library's catalogue [ف: 8-386] gives «876» for this copy (p.386: entry ع/876 sharh du'a al-sabah; p.387 copied 1276H)"
+  },
+  {
+   "library": "asfhan-danshgah-30",
+   "shelfmark": "2400",
+   "work": "al-mufassal-fi-sanat-il-arab-v30-1951",
+   "to": "240",
+   "why": "Fankha prints «240» where the OCR text had «2400»; the library's catalogue [نشریه: 11-917] gives «240» for this copy (p.917: Al-Mufassal Zamakhshari, shelfmark 240, 11th c. naskh)"
+  },
+  {
+   "library": "thran-mgls-4",
+   "shelfmark": "828",
+   "work": "navad-va-noh-nam-e-xoday-v33-1888",
+   "to": "878",
+   "why": "Fankha prints «878» where the OCR text had «828»; the library's catalogue [ف: 3-116] gives «878» for this copy (p.116: no.878 collection, 99-verse riddle, late 9th c., 12.5x17.5)"
+  },
+  {
+   "library": "mshhd-rdoy-1",
+   "shelfmark": "ض15172",
+   "work": "nur-ul-uyun-li-l-muttaqin-v33-1986",
+   "to": "ض15177",
+   "why": "Fankha prints «ض15177» where the OCR text had «ض15172»; the library's catalogue [ف: 20-585] gives «ض15177» for this copy (p.585-586: no.698 Nur al-uyun, ض15177, 14.7x21.8)"
+  }
+ ]
+}
