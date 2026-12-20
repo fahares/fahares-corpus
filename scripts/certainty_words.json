@@ -1,0 +1,19 @@
+{
+ "_note": "The cataloguer's hedge words and the level of doubt each says; any other hedge word is probable. The same table as App\\Support\\Certainty::WORDS on the site (fahares backlog item 18, docs/plans/certainty-policy.md); change both together.",
+ "levels": ["certain", "probable", "doubtful"],
+ "words": {
+  "؟": "doubtful",
+  "شاید": "doubtful",
+  "ممکن است": "doubtful",
+  "یکی از چند انتساب": "doubtful",
+  "محتملاً": "probable",
+  "احتمالاً": "probable",
+  "به احتمال": "probable",
+  "به احتمال قوی": "probable",
+  "ظاهراً": "probable",
+  "گویا": "probable",
+  "به نظر می‌رسد": "probable",
+  "گمان می‌رود": "probable",
+  "منسوب به": "probable"
+ }
+}

@@ -5,7 +5,8 @@ hands of an album of calligraphy («کا: احمد نیریزی در 1134ق، م
 
 The copies whose scribes differ between two parser outputs (--before DIR, and json/fankha_v2 now) are matched to the
 site's copies by their text. A record gives the first scribe's name before and now (with his note: where he lived,
-his date in a list) and the scribes after him, each with a note of his part, his date and the cataloguer's doubt.
+his date in a list) and the scribes after him, each with a note of his part and his date, and the cataloguer's doubt
+apart (hedge, certainty; step 14.773).
 Left out: a copy whose text the site holds twice or not at all, and one whose first scribe became another person's
 name. Output: a file for `fahares:add-copy-scribes`, which writes only where the copy still has that one scribe.
 
@@ -25,11 +26,18 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / 'scripts'))
 from fankha_v2_db_compare import query, rkey  # noqa: E402
 import fankha_parser_v2 as P  # noqa: E402
+from certainty import level  # noqa: E402
 
 
 def note(s):
-    """A scribe's part, date and the cataloguer's doubt, as one note."""
-    return '، '.join(x for x in (s.get('portion'), s.get('note'), s.get('hedge')) if x) or None
+    """A scribe's part and date, as one note. The cataloguer's doubt goes apart, in «hedge» and «certainty» (fahares
+    step 14.773), which the site keeps in manuscript_people.hedge_raw and certainty; it was the note's last piece."""
+    return '، '.join(x for x in (s.get('portion'), s.get('note')) if x) or None
+
+
+def doubt(s):
+    """The hedge word and its level, when the cataloguer gave one"""
+    return {'hedge': s['hedge'], 'certainty': level(s['hedge'])} if s.get('hedge') else {}
 
 
 def clean_first(name, remark):
@@ -98,8 +106,9 @@ def main():
             first['to'], head['note'] = dm.group('n').strip(), '، '.join(x for x in (dm.group('d').strip(), head.get('note')) if x)
         if note(head):
             first['note'] = note(head)
+        first.update(doubt(head))
         # «…، نستعلیق محمد زاده از طایفه بای بقا در»: a sentence cut off, not a name
-        scribes = [{k2: v for k2, v in (('name', s['name']), ('note', note(s))) if v} for s in now[1:]
+        scribes = [{k2: v for k2, v in (('name', s['name']), ('note', note(s))) if v} | doubt(s) for s in now[1:]
                    if not re.search(r'طایفه|\sدر$', s['name'])]
         first.update(clean_first(first['to'], first.get('note')))
         if 'note' in first:

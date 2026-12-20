@@ -26,12 +26,13 @@ import sys
 from typing import Any, Dict, List, Optional, Tuple
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from certainty import add_levels  # noqa: E402
 from fankha_parser import (  # noqa: E402
     parse_header_line, extract_title_form_and_clean, parse_subjects, parse_languages, parse_date_triad,
     extract_author_and_date, is_author_line, is_bib_citation, split_bib_citations, is_catalog_citation,
 )
 
-PARSER_VERSION = '2.10.0'
+PARSER_VERSION = '2.11.0'
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PAGE = re.compile(r'<!--\s*page:\s*(\d+)\s*-->')
 INVISIBLE = re.compile(r'[‎‏‪-‮﻿]')
@@ -70,8 +71,9 @@ def prepare(text: str) -> List[Line]:
 
 # ---------------------------------------------------------------- hedges
 
+# a hedge word stands before a space, or glued to a date (fahares step 14.773: «محتملاًقرن12», «احتمالا1050»)
 HEDGE_LEAD = re.compile(r'^(?P<h>[؟?]|منسوب\s+به|گویا|ظاهراً|ظاهرا|احتمالاً|احتمالا|محتملاً|محتملا|شاید|به\s+احتمال\s+قوی)'
-                        r'(?:\s+از)?(?:\s+|$)')
+                        r'(?:\s+از)?(?:\s+|$|(?=[0-9۰-۹٠-٩]|قرن|سده))')
 HEDGE_TAIL = re.compile(r'\s*(?P<h>\((?:؟|\?|احتمالاً|احتمالا|ظاهراً|ظاهرا|گویا)\)|[؟?])$')
 
 
@@ -89,6 +91,17 @@ def split_hedge(v: Optional[str]) -> Tuple[Optional[str], Optional[str]]:
         v = v[:m.start()]
     v = v.strip(' ،؛.:')
     return (v or None), (' '.join(hedges) or None)
+
+
+def split_name_hedge(v: Optional[str]) -> Tuple[Optional[str], Optional[str]]:
+    """split_hedge for a person's name, where a final «؟» or «(؟)» is a doubt about reading its last word, not about
+    the person (fahares step 14.766): it stays in the name. «(گویا)» after a name, and a hedge word before it, are hedges."""
+    m = HEDGE_TAIL.search(v or '')
+    if m and m.group('h').strip('()') in ('؟', '?'):
+        name, hedge = split_hedge(v[:m.start()])
+        mark = m.group('h')
+        return ((name + (' ' if mark.startswith('(') else '') + mark) if name else None), hedge
+    return split_hedge(v)
 
 # ---------------------------------------------------------------- scripts (rulings of question 2)
 
@@ -698,13 +711,17 @@ def set_original(c, v: str):
 
 def parse_scribe(c, v: str):
     v = v.strip()
-    name, hedge = split_hedge(v)
+    # «مؤلف (؟)»: the copy may be the author's own, with doubt
+    bare, bare_hedge = split_hedge(v)
+    if bare:
+        bare = re.sub(r'^به\s+خط\s+', '', bare).strip()
+        bare = re.sub(r'^(?:گرد\s*آورنده|گردآورنده|جامع|خود\s+(?:مؤلف|مولف|مصنف))$', 'مؤلف', bare)
+    if bare and AUTOGRAPH_RE.match(bare):
+        c['is_autograph'], c['autograph_hedge'] = True, bare_hedge
+        return
+    name, hedge = split_name_hedge(v)
     if name:
         name = re.sub(r'^به\s+خط\s+', '', name).strip()
-        name = re.sub(r'^(?:گرد\s*آورنده|گردآورنده|جامع|خود\s+(?:مؤلف|مولف|مصنف))$', 'مؤلف', name)
-    if name and AUTOGRAPH_RE.match(name):
-        c['is_autograph'], c['autograph_hedge'] = True, hedge
-        return
     if not name:
         return
     portion = None
@@ -914,7 +931,8 @@ def join_scribe(c, ch: str) -> bool:
         return False
     hedge = None
     hm = SCRIBE_HEDGE.search(body)
-    if hm:
+    # a final «؟» is a doubt about reading the name, which keeps it (split_name_hedge)
+    if hm and (hm.group(1) or hm.group(2)) not in ('؟', '?'):
         hedge, body = hm.group(1) or hm.group(2), body[:hm.start()].strip()
     portion = remark = None
     pm = re.match(r'^(?P<n>.*?)\s*\((?P<p>[^()]*)\)\s*(?P<r>.*)$', body)
@@ -1570,7 +1588,8 @@ def parse_work(lines: List[Line], vol: int, ordinal: int) -> Dict[str, Any]:
     w['copies'] = copies
     link_part_refs(w)
     apply_compound_people(w)
-    return w
+    # the level of doubt beside every hedge word, from the table the site reads too (fahares step 14.773)
+    return add_levels(w)
 
 
 # Compound names, «الف و ب» or «الف و دیگران» (fahares backlog item 28, step 14.491). The reviewed decision for each
